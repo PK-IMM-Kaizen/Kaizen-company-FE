@@ -22,6 +22,9 @@ export default defineNuxtConfig({
         plugins: [
             tailwindcss(),
         ],
+        server: {
+            allowedHosts: ['roaming-filler-stole.ngrok-free.dev']
+        },
     },
 })
 

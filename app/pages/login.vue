@@ -113,22 +113,22 @@ const handleLogin = () => {
           </button>
         </form>
 
-<!--        <div class="mt-8 p-4 rounded bg-[#F7F6F5] border border-[#E0DEDC]">-->
-<!--          <p class="text-xs font-bold mb-3 font-['Montserrat',sans-serif] text-[#555]">-->
-<!--            Demo — Klik untuk isi otomatis (password: admin123)-->
-<!--          </p>-->
-<!--          <div class="grid grid-cols-2 gap-2">-->
-<!--            <button-->
-<!--                v-for="acc in demoAccounts"-->
-<!--                :key="acc.role"-->
-<!--                @click="fillDemo(acc.email)"-->
-<!--                type="button"-->
-<!--                class="text-xs px-3 py-1.5 rounded font-semibold transition-colors text-left bg-white border border-[#E0DEDC] text-[#333] hover:border-[#C8102E] font-['Montserrat',sans-serif]"-->
-<!--            >-->
-<!--              {{ acc.label }}-->
-<!--            </button>-->
-<!--          </div>-->
-<!--        </div>-->
+        <div class="mt-8 p-4 rounded bg-[#F7F6F5] border border-[#E0DEDC]">
+          <p class="text-xs font-bold mb-3 font-['Montserrat',sans-serif] text-[#555]">
+            Demo — Klik untuk isi otomatis (password: admin123)
+          </p>
+          <div class="grid grid-cols-2 gap-2">
+            <button
+                v-for="acc in demoAccounts"
+                :key="acc.role"
+                @click="fillDemo(acc.email)"
+                type="button"
+                class="text-xs px-3 py-1.5 rounded font-semibold transition-colors text-left bg-white border border-[#E0DEDC] text-[#333] hover:border-[#C8102E] font-['Montserrat',sans-serif]"
+            >
+              {{ acc.label }}
+            </button>
+          </div>
+        </div>
 
         <button
             @click="navigateTo('/')"

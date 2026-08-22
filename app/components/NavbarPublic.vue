@@ -7,14 +7,13 @@ const scrolled = ref(false)
 const mobileOpen = ref(false)
 
 const navItems = [
-  { label: 'Beranda', path: '/' },
-  { label: 'Profil Organisasi', path: '/profile' },
-  { label: 'Kepengurusan', path: '/management' },
-  { label: 'Profil Bidang', path: '/division' },
-  { label: 'Berita', path: '/news' },
-  { label: 'Ekowir', path: '/ekowir' },
-  { label: 'Alumni', path: '/alumni' },
-  { label: 'Kontak', path: '/contact' },
+  { label: 'Beranda', path: '/public' },
+  { label: 'Profil Organisasi', path: '/public/profile' },
+  { label: 'Kepengurusan', path: '/public/management' },
+  { label: 'Profil Bidang', path: '/public/division' },
+  { label: 'Berita', path: '/public/news' },
+  { label: 'Alumni', path: '/public/alumni' },
+  { label: 'Kontak', path: '/public/contact' },
 ]
 
 const handleScroll = () => {
@@ -60,8 +59,8 @@ onUnmounted(() => {
           </div>
 
           <div class="hidden lg:flex items-center gap-3">
-            <NuxtLink to="/login" class="btn-primary !px-[14px] !py-[6px] !text-xs">
-              Admin
+            <NuxtLink to="/kaizen-company" class="btn-primary !px-[14px] !py-[6px] !text-xs">
+              Kaizen Company
             </NuxtLink>
           </div>
 
@@ -123,11 +122,11 @@ onUnmounted(() => {
 
           <div class="pt-6 mt-4 border-t border-[var(--border)]">
             <NuxtLink
-                to="/login"
+                to="/kaizen-company"
                 @click="mobileOpen = false"
                 class="btn-primary w-full justify-center"
             >
-              Masuk Admin
+              Kaizen Company
             </NuxtLink>
           </div>
         </div>

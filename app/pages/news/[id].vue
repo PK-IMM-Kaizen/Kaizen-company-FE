@@ -74,7 +74,7 @@ const related = computed(() => {
     <div v-else>
       <div class="max-w-4xl mx-auto px-4 sm:px-6 py-5">
         <div class="flex items-center gap-2 text-xs text-[#888] font-['Montserrat',sans-serif]">
-          <button @click="navigateTo('/')" class="hover:underline">Beranda</button>
+          <button @click="navigateTo('/public')" class="hover:underline">Beranda</button>
           <span>/</span>
           <button @click="navigateTo('/news')" class="hover:underline">Berita</button>
           <span>/</span>

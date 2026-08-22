@@ -1,10 +1,6 @@
-<script setup lang="ts">
-
-</script>
-
 <template>
   <div class="min-h-screen flex flex-col">
-    <Navbar />
+    <NavbarPublic />
 
     <main class="flex-1">
       <slot />
@@ -13,4 +9,3 @@
     <Footer />
   </div>
 </template>
-

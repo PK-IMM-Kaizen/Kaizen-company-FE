@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap');
 @import "tailwindcss";
 
 :root {
@@ -30,6 +31,33 @@
     --footer-surface: #222222;
     --footer-border: #333333;
     --footer-text-muted: #aaaaaa;
+
+    --brand: #C8102E;
+    --brand-dark: #9A0B22;
+    --brand-hover: #B00E28;
+    --brand-light: #FFF1F2;
+    --brand-muted: #FECDD3;
+
+    --gold: #D97706;
+    --gold-light: #FEF3C7;
+
+    --ink: #111827;
+    --ink-muted: #6B7280;
+    --ink-light: #9CA3AF;
+
+    --canvas: #0A0A0A;
+
+    --neutral-50: #F9FAFB;
+    --neutral-100: #F3F4F6;
+    --neutral-200: #E5E7EB;
+    --neutral-300: #D1D5DB;
+    --neutral-400: #9CA3AF;
+    --neutral-500: #6B7280;
+    --neutral-600: #4B5563;
+    --neutral-700: #374151;
+    --neutral-800: #1F2937;
+    --neutral-900: #111827;
+    --neutral-950: #030712;
 }
 
 @theme inline {
@@ -39,12 +67,46 @@
     --color-surface: var(--surface);
     --color-surface-2: var(--surface-2);
     --color-border: var(--border);
+
+    --color-brand: var(--brand);
+    --color-brand-dark: var(--brand-dark);
+    --color-brand-hover: var(--brand-hover);
+    --color-brand-light: var(--brand-light);
+    --color-brand-muted: var(--brand-muted);
+
+    --color-gold: var(--gold);
+    --color-gold-light: var(--gold-light);
+
+    --color-ink: var(--ink);
+    --color-ink-muted: var(--ink-muted);
+    --color-ink-light: var(--ink-light);
+
+    --color-canvas: var(--canvas);
+
+    --color-neutral-50: var(--neutral-50);
+    --color-neutral-100: var(--neutral-100);
+    --color-neutral-200: var(--neutral-200);
+    --color-neutral-300: var(--neutral-300);
+    --color-neutral-400: var(--neutral-400);
+    --color-neutral-500: var(--neutral-500);
+    --color-neutral-600: var(--neutral-600);
+    --color-neutral-700: var(--neutral-700);
+    --color-neutral-800: var(--neutral-800);
+    --color-neutral-900: var(--neutral-900);
+    --color-neutral-950: var(--neutral-950);
+
     --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
     --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
 }
 
 * {
     box-sizing: border-box;
+    scrollbar-width: thin;
+    scrollbar-color: transparent transparent;
+}
+
+*:hover {
+    scrollbar-color: var(--neutral-300) transparent;
 }
 
 html {
@@ -122,49 +184,12 @@ h1, h2, h3, h4, h5, h6 {
     border-radius: var(--radius);
 }
 
-.badge-available {
-    background: #D4EDDA;
-    color: #1A5730;
-    font-size: 0.7rem;
-    font-weight: 600;
-    padding: 2px 8px;
-    border-radius: 999px;
-    font-family: 'Montserrat', sans-serif;
-}
-.badge-unavailable {
-    background: #F8D7DA;
-    color: #842029;
-    font-size: 0.7rem;
-    font-weight: 600;
-    padding: 2px 8px;
-    border-radius: 999px;
-    font-family: 'Montserrat', sans-serif;
-}
-.badge-draft {
-    background: #FFF3CD;
-    color: #7A5C00;
-    font-size: 0.7rem;
-    font-weight: 600;
-    padding: 2px 8px;
-    border-radius: 999px;
-    font-family: 'Montserrat', sans-serif;
-}
-.badge-published {
-    background: #D1ECF1;
-    color: #0C5460;
-    font-size: 0.7rem;
-    font-weight: 600;
-    padding: 2px 8px;
-    border-radius: 999px;
-    font-family: 'Montserrat', sans-serif;
-}
+.badge-available { background: #D4EDDA; color: #1A5730; font-size: 0.7rem; font-weight: 600; padding: 2px 8px; border-radius: 999px; font-family: 'Montserrat', sans-serif; }
+.badge-unavailable { background: #F8D7DA; color: #842029; font-size: 0.7rem; font-weight: 600; padding: 2px 8px; border-radius: 999px; font-family: 'Montserrat', sans-serif; }
+.badge-draft { background: #FFF3CD; color: #7A5C00; font-size: 0.7rem; font-weight: 600; padding: 2px 8px; border-radius: 999px; font-family: 'Montserrat', sans-serif; }
+.badge-published { background: #D1ECF1; color: #0C5460; font-size: 0.7rem; font-weight: 600; padding: 2px 8px; border-radius: 999px; font-family: 'Montserrat', sans-serif; }
 
-/* Admin table */
-.admin-table {
-    width: 100%;
-    border-collapse: collapse;
-    font-size: 0.875rem;
-}
+.admin-table { width: 100%; border-collapse: collapse; font-size: 0.875rem; }
 .admin-table th {
     background: var(--surface);
     color: var(--text-secondary);
@@ -177,20 +202,10 @@ h1, h2, h3, h4, h5, h6 {
     text-align: left;
     border-bottom: 1px solid var(--border);
 }
-.admin-table td {
-    padding: 12px 16px;
-    border-bottom: 1px solid var(--border);
-    color: var(--text-primary);
-    vertical-align: middle;
-}
-.admin-table tr:hover td {
-    background: var(--surface);
-}
-.admin-table tr:last-child td {
-    border-bottom: none;
-}
+.admin-table td { padding: 12px 16px; border-bottom: 1px solid var(--border); color: var(--text-primary); vertical-align: middle; }
+.admin-table tr:hover td { background: var(--surface); }
+.admin-table tr:last-child td { border-bottom: none; }
 
-/* Form inputs */
 .form-input {
     width: 100%;
     padding: 0.5rem 0.75rem;
@@ -226,4 +241,3 @@ h1, h2, h3, h4, h5, h6 {
     background: var(--primary);
     margin-bottom: 1rem;
 }
-
