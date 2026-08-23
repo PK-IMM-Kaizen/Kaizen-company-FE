@@ -7,13 +7,13 @@ const scrolled = ref(false)
 const mobileOpen = ref(false)
 
 const navItems = [
-  { label: 'Beranda', path: '/public' },
-  { label: 'Profil Organisasi', path: '/public/profile' },
-  { label: 'Kepengurusan', path: '/public/management' },
-  { label: 'Profil Bidang', path: '/public/division' },
-  { label: 'Berita', path: '/public/news' },
-  { label: 'Alumni', path: '/public/alumni' },
-  { label: 'Kontak', path: '/public/contact' },
+  { label: 'Beranda', path: '/' },
+  { label: 'Profil Organisasi', path: '/profile' },
+  { label: 'Kepengurusan', path: '/management' },
+  { label: 'Profil Bidang', path: '/division' },
+  { label: 'Berita', path: '/news' },
+  { label: 'Alumni', path: '/alumni' },
+  { label: 'Kontak', path: '/contact' },
 ]
 
 const handleScroll = () => {

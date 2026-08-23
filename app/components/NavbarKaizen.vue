@@ -30,7 +30,7 @@ const isActive = (to: string) => {
       <div class="flex items-center h-16 gap-6">
 
         <NuxtLink
-            to="/public"
+            to="/"
             class="flex items-center gap-1.5 text-xs text-white/40 hover:text-white/70 transition-colors flex-shrink-0"
         >
           <Icon name="ph:arrow-left-bold" class="text-sm" />

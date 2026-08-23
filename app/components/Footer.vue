@@ -8,7 +8,6 @@ const navLinks = [
 
 const contentLinks = [
   { label: 'Berita & Dokumentasi', path: '/news' },
-  { label: 'Produk Ekowir', path: '/ekowir' },
   { label: 'Alumni Inspiratif', path: '/alumni' },
   { label: 'Kontak', path: '/contact' },
 ]

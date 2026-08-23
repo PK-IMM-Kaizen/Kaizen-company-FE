@@ -18,6 +18,19 @@ export default defineNuxtConfig({
     supabase: {
         redirect: false
     },
+    icon: {
+        clientBundle: {
+            icons: [
+                'lucide:image',
+                'lucide:calendar',
+                'lucide:chevron-left',
+                'lucide:chevron-right',
+                'lucide:instagram',
+                'lucide:mail',
+                'mdi:whatsapp'
+            ]
+        }
+    },
     vite: {
         plugins: [
             tailwindcss(),

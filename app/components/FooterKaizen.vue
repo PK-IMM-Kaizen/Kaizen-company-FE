@@ -6,7 +6,7 @@
         <span class="text-white/40 text-xs">Kaizen Company — Bagian dari IMM Kaizen</span>
       </div>
 
-      <NuxtLink to="/public" class="text-xs text-white/30 hover:text-white/60 transition-colors">
+      <NuxtLink to="/app/pages" class="text-xs text-white/30 hover:text-white/60 transition-colors">
         Kembali ke IMM Kaizen &rarr;
       </NuxtLink>
     </div>
