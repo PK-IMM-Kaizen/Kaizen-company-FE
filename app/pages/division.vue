@@ -14,15 +14,15 @@ const divisions = [
   },
   {
     id: '3',
-    name: 'Bidang Riset Pengembangan Keilmuan',
-    description: 'Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto.',
-    color: 'var(--accent-light)'
-  },
-  {
-    id: '4',
     name: 'Bidang Hikmah Politik Kebijakan Publik',
     description: 'Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est.',
     color: 'var(--info)'
+  },
+  {
+    id: '4',
+    name: 'Bidang Riset Pengembangan Keilmuan',
+    description: 'Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto.',
+    color: 'var(--accent-light)'
   },
   {
     id: '5',
@@ -32,15 +32,15 @@ const divisions = [
   },
   {
     id: '6',
-    name: 'Bidang Ekonomi Kewirausahaan',
-    description: 'Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur, vel illum qui dolorem eum fugiat quo voluptas nulla pariatur?',
-    color: 'var(--gold)'
-  },
-  {
-    id: '7',
     name: 'Bidang Sosial Pemberdayaan Masyarakat',
     description: 'At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi sint occaecati.',
     color: 'var(--neutral-600)'
+  },
+  {
+    id: '7',
+    name: 'Bidang Ekonomi Kewirausahaan',
+    description: 'Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur, vel illum qui dolorem eum fugiat quo voluptas nulla pariatur?',
+    color: 'var(--gold)'
   },
   {
     id: '8',

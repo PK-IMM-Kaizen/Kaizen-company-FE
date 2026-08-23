@@ -1,48 +1,40 @@
 <script setup lang="ts">
 const contactChannels = [
   {
-    icon: '📸',
+    icon: 'mdi:instagram',
     platform: 'Instagram',
-    handle: '@immkaizen_official',
+    handle: '@imm_kaizen',
+    link: 'https://www.instagram.com/imm_kaizen/',
     desc: 'Ikuti kami untuk update kegiatan terbaru',
     color: '#E1306C',
-    placeholder: true,
   },
   {
-    icon: '💬',
-    platform: 'WhatsApp',
-    handle: '+62 8xx-xxxx-xxxx',
-    desc: 'Hubungi pengurus aktif melalui WhatsApp',
-    color: '#25D366',
-    placeholder: true,
-  },
-  {
-    icon: '✉️',
+    icon: 'mdi:email-outline',
     platform: 'Email',
     handle: 'immkaizen@email.com',
+    link: 'mailto:immkaizen@email.com',
     desc: 'Kirimkan pertanyaan atau surat resmi',
-    color: '#C8102E',
-    placeholder: true,
+    color: 'var(--primary)',
   },
   {
-    icon: '🎵',
+    icon: 'mdi:tiktok',
     platform: 'TikTok',
     handle: '@immkaizen',
+    link: 'https://tiktok.com/@immkaizen',
     desc: 'Konten kreatif dan dokumentasi kegiatan',
-    color: '#000000',
-    placeholder: true,
+    color: 'var(--ink)',
   },
 ]
 </script>
 
 <template>
-  <div>
-    <div class="py-14 bg-[#C8102E]">
+  <div class="bg-[var(--background)] min-h-screen">
+    <div class="py-14 bg-[var(--primary)]">
       <div class="max-w-7xl mx-auto px-4 sm:px-6">
-        <div class="text-xs font-bold uppercase tracking-widest mb-2 text-white/60 font-['Montserrat',sans-serif]">
+        <div class="section-label mb-2 !text-white/70">
           Hubungi Kami
         </div>
-        <h1 class="text-3xl font-black text-white font-['Montserrat',sans-serif]">
+        <h1 class="text-3xl font-black text-white font-display">
           Kontak Resmi
         </h1>
       </div>
@@ -52,74 +44,78 @@ const contactChannels = [
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
 
         <div>
-          <div class="text-xs font-bold uppercase tracking-widest mb-3 text-[#C8102E] font-['Montserrat',sans-serif]">
+          <div class="section-label mb-3">
             Kanal Komunikasi Resmi
           </div>
-          <h2 class="text-xl font-black mb-8 font-['Montserrat',sans-serif]">
-            Kami siap menjawab pertanyaan Anda
+          <h2 class="text-xl font-black mb-8 font-display text-[var(--text-primary)]">
+            Mari terhubung bersama kami
           </h2>
 
           <div class="space-y-4">
             <div
                 v-for="item in contactChannels"
                 :key="item.platform"
-                class="flex items-start gap-4 p-4 rounded border border-[#E0DEDC] bg-white"
+                class="flex items-start gap-4 p-4 rounded-xl border border-[var(--border)] bg-[var(--card)] transition-all hover:shadow-sm"
             >
-              <div class="w-10 h-10 flex items-center justify-center rounded text-xl flex-shrink-0 bg-[#F7F6F5]">
-                {{ item.icon }}
+              <div class="w-12 h-12 flex items-center justify-center rounded-lg flex-shrink-0 bg-[var(--surface-2)]">
+                <Icon :name="item.icon" class="w-6 h-6" :style="{ color: item.color }" />
               </div>
+
               <div class="flex-1">
-                <div class="flex items-center gap-2">
-                  <h4 class="font-bold text-sm font-['Montserrat',sans-serif]">
+                <div class="flex items-center gap-2 mb-1">
+                  <h4 class="font-bold text-sm font-display text-[var(--text-primary)]">
                     {{ item.platform }}
                   </h4>
-                  <span
-                      v-if="item.placeholder"
-                      class="text-xs px-1.5 py-0.5 rounded bg-[#FFF3CD] text-[#856404] font-semibold font-['Montserrat',sans-serif]"
-                  >
-                    Placeholder
-                  </span>
                 </div>
-                <p
-                    class="text-sm font-semibold font-['Inter',sans-serif]"
+                <a
+                    :href="item.link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="text-sm font-bold font-sans hover:underline transition-all"
                     :style="{ color: item.color }"
                 >
                   {{ item.handle }}
-                </p>
-                <p class="text-xs mt-0.5 text-[#888]">
+                </a>
+                <p class="text-xs mt-1 text-[var(--text-secondary)] leading-relaxed">
                   {{ item.desc }}
                 </p>
               </div>
             </div>
           </div>
-
-          <div class="mt-6 p-4 rounded text-xs bg-[#FFF8E7] border border-[#F0E4B0] text-[#7A5C00]">
-            <strong>Catatan:</strong> Informasi kontak di atas adalah placeholder. Data kontak resmi akan diperbarui setelah dikonfirmasi oleh pengurus.
-          </div>
         </div>
 
         <div>
-          <div class="text-xs font-bold uppercase tracking-widest mb-3 text-[#C8102E] font-['Montserrat',sans-serif]">
+          <div class="section-label mb-3">
             Lokasi
           </div>
-          <h2 class="text-xl font-black mb-6 font-['Montserrat',sans-serif]">
+          <h2 class="text-xl font-black mb-6 font-display text-[var(--text-primary)]">
             Alamat Sekretariat
           </h2>
 
-          <div class="rounded overflow-hidden mb-5 bg-[#F0EFEE] h-[280px] border border-[#E0DEDC] flex flex-col items-center justify-center gap-2">
-            <span class="text-3xl">📍</span>
-            <p class="text-sm font-bold font-['Montserrat',sans-serif]">Peta Lokasi</p>
-            <p class="text-xs text-[#888]">Akan diintegrasikan dengan Google Maps</p>
+          <div class="rounded-xl overflow-hidden mb-6 bg-[var(--surface-2)] h-[320px] border border-[var(--border)] relative shadow-sm group">
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3957.821360699042!2d112.78018257500021!3d-7.261163471342671!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd7fa0170425785%3A0x1b1f9bc97af325d7!2sUniversitas%20Muhammadiyah%20Surabaya!5e0!3m2!1sid!2sid!4v1715000000000!5m2!1sid!2sid"
+                width="100%"
+                height="100%"
+                style="border:0;"
+                allowfullscreen="false"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                class="absolute inset-0 grayscale transition-all duration-500 group-hover:grayscale-0"
+            ></iframe>
           </div>
 
-          <div class="p-4 rounded bg-[#F7F6F5] border border-[#E0DEDC]">
-            <h4 class="font-bold text-sm mb-1 font-['Montserrat',sans-serif]">
-              Sekretariat IMM Kaizen
-            </h4>
-            <p class="text-sm leading-relaxed text-[#666]">
-              [Alamat sekretariat akan diisi sesuai data resmi]<br />
-              Jam Operasional: Senin – Jumat, 09.00 – 16.00 WIB
-            </p>
+          <div class="p-5 rounded-xl bg-[var(--surface)] border border-[var(--border)] flex gap-4">
+            <Icon name="mdi:map-marker-radius" class="w-8 h-8 flex-shrink-0 text-[var(--primary)] mt-1" />
+            <div>
+              <h4 class="font-bold text-sm mb-2 font-display text-[var(--text-primary)]">
+                Sekretariat IMM Kaizen
+              </h4>
+              <p class="text-sm leading-relaxed text-[var(--text-secondary)]">
+                Fakultas Teknik, Universitas Muhammadiyah Surabaya <br />
+                Jl. Sutorejo No.59, Dukuh Sutorejo, Kec. Mulyorejo, Surabaya, Jawa Timur 60113 <br /><br />
+              </p>
+            </div>
           </div>
         </div>
 
@@ -127,4 +123,3 @@ const contactChannels = [
     </div>
   </div>
 </template>
-

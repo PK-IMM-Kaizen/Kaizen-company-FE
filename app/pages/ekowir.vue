@@ -43,7 +43,6 @@ const products = [
   }
 ]
 
-// Computed property untuk memfilter produk secara otomatis & reaktif
 const filteredProducts = computed(() => {
   if (activeCategory.value === 'Semua') {
     return products

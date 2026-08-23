@@ -81,7 +81,6 @@ const STATS = [
         </div>
       </div>
 
-      <!-- Dekorasi Ambient Tambahan -->
       <div class="absolute right-0 top-0 w-96 h-96 rounded-full bg-brand/5 blur-3xl pointer-events-none"></div>
       <div class="absolute left-1/4 bottom-0 w-64 h-64 rounded-full bg-white/5 blur-3xl pointer-events-none"></div>
     </section>
@@ -166,7 +165,6 @@ const STATS = [
       </div>
     </section>
 
-    <!-- Collaboration CTA -->
     <section class="bg-brand py-20 relative overflow-hidden">
       <div
           class="absolute inset-0 opacity-10 pointer-events-none"

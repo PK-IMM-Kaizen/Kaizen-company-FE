@@ -9,7 +9,7 @@ const stats = [
 const divisionsPreview = [
   {
     id: 1,
-    name: 'Organisasi (ORGOM)',
+    name: 'Organisasi (BIDOR)',
     photo: ''
   },
   {
@@ -19,12 +19,12 @@ const divisionsPreview = [
   },
   {
     id: 3,
-    name: 'Hikmah & Advokasi (HIKMAH)',
+    name: 'Hikmah Politik Kebijakan Publik (HPKP)',
     photo: ''
   },
   {
     id: 4,
-    name: 'Riset & Keilmuan (RPK)',
+    name: 'Riset Pengembangan Keilmuan (RPK)',
     photo: ''
   }
 ]
@@ -195,10 +195,10 @@ const alumniData = [
               Komisariat Kaizen,<br />Melahirkan Pemimpin Masa Depan
             </h2>
             <p class="text-sm leading-relaxed mb-4 text-[var(--text-secondary)] font-sans">
-              Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ab ad asperiores aspernatur delectus eaque earum magni, molestias obcaecati odit placeat quo recusandae similique soluta tempora tenetur ullam unde vero vitae.
+              Pimpinan Komisariat (PK) Ikatan Mahasiswa Muhammadiyah (IMM) Kaizen adalah salah satu basis perkaderan tingkat komisariat di lingkungan Fakultas Teknik Universitas Muhammadiyah Surabaya (UM Surabaya).
             </p>
             <p class="text-sm leading-relaxed mb-6 text-[var(--text-secondary)] font-sans">
-              Dengan semangat <em>Kaizen</em> — perbaikan terus-menerus — kami mendorong setiap anggota untuk terus berkembang, berinovasi, dan memberikan kontribusi terbaik.
+              Nama <em>Kaizen</em> sendiri diambil dari filosofi Jepang yang bermakna perbaikan atau perubahan berkesinambungan menuju arah yang lebih baik
             </p>
             <NuxtLink
                 to="/profile"

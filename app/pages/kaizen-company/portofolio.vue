@@ -83,7 +83,6 @@ const filtered = computed(() => {
           </div>
         </div>
 
-        <!-- Empty State (Jika tidak ada portofolio di kategori tersebut) -->
         <div v-if="filtered.length === 0" class="text-center py-24 flex flex-col items-center justify-center">
           <Icon name="ph:folder-open-duotone" class="text-5xl text-white/20 mb-4" />
           <p class="text-white/30">Belum ada karya dalam kategori ini.</p>

@@ -7,7 +7,7 @@ const alumniData = [
     role: 'Founder Edutech Startup',
     bio: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt.',
     achievement: 'Penghargaan Lorem Ipsum 2023',
-    photo: '' // Kosongkan untuk memicu ImageFallback
+    photo: ''
   },
   {
     id: 2,

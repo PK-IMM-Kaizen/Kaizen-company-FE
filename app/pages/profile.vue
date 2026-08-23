@@ -4,39 +4,38 @@ import { navigateTo } from '#app'
 import logoImg from '~~/public/img/logo.jpg'
 
 const historyData = [
-  { year: '2017', event: '' },
-  { year: '2019', event: '' },
-  { year: '2021', event: '' },
-  { year: '2023', event: '' },
-  { year: '2026', event: 'Peluncuran Kaizen Company' },
+  { year: '2019', event: 'Keberadaan IMM Kaizen terdokumentasi aktif. Pelaksanaan Teras Perkaderan di SMP Muhammadiyah 10 Surabaya di bawah pimpinan Ketum Artansyah Rahmatan Putra.' },
+  { year: '2025', event: 'Tercatat secara eksplisit dalam dokumen resmi UMSurabaya sebagai wadah komisariat mahasiswa Fakultas Teknik.' },
+  { year: '2026', event: 'Konsisten melaksanakan perkaderan (DAD), Baksos di berbagai wilayah Jawa Timur, dan Srawung Kader.' },
 ]
 
 const infoData = [
-  { label: 'Nama Resmi', value: 'IMM Komisariat Kaizen' },
-  { label: 'Tahun Berdiri', value: '2017' },
-  { label: 'Status', value: 'Aktif' },
-  { label: 'Anggota Aktif', value: '80+ Orang' },
-  { label: 'Jumlah Bidang', value: '10 Bidang' },
+  { label: 'Nama Resmi', value: 'PK IMM Kaizen' },
+  { label: 'Basis Cabang', value: 'PC IMM Kota Surabaya' },
+  { label: 'Koorkom', value: 'UM Surabaya' },
+  { label: 'Fakultas', value: 'Fakultas Teknik' },
+  { label: 'Tagline', value: '#kaderautentik' },
 ]
 </script>
 
 <template>
-  <div>
-    <div class="py-14 bg-primary-brand">
+  <div class="bg-[var(--background)]">
+    <div class="py-14 bg-[var(--brand)]">
       <div class="max-w-7xl mx-auto px-4 sm:px-6">
-        <div class="section-label mb-2 text-white/60">Tentang Kami</div>
-        <h1 class="text-3xl font-black text-white font-display">Profil Organisasi</h1>
+        <div class="section-label mb-2 !text-white/70">Tentang Kami</div>
+        <h1 class="text-3xl font-display text-white">Profil Organisasi</h1>
       </div>
     </div>
 
     <div class="max-w-7xl mx-auto px-4 sm:px-6 py-16">
       <div class="grid grid-cols-1 lg:grid-cols-3 gap-12">
+
         <div class="lg:col-span-2 space-y-10">
 
           <div>
             <div class="section-label mb-3">Identitas Organisasi</div>
-            <h2 class="text-xl font-black mb-6 font-display">
-              IMM Komisariat Kaizen
+            <h2 class="text-xl font-display text-[var(--text-primary)] mb-6">
+              Pimpinan Komisariat IMM Kaizen
             </h2>
 
             <div
@@ -53,50 +52,60 @@ const infoData = [
                   class="h-[200px] w-[200px] object-contain mix-blend-screen brightness-110 drop-shadow-[0_0_32px_rgba(224,123,26,0.4)]"
               />
               <div class="absolute bottom-4 right-6 text-right">
-                <p class="text-white font-black text-lg font-display">IMM KAIZEN</p>
+                <p class="text-white font-display font-bold text-lg">IMM KAIZEN</p>
                 <p class="text-xs text-[var(--accent)] font-display font-semibold tracking-[0.1em]">
-                  KOMISARIAT KAIZEN
+                  FAKULTAS TEKNIK UM SURABAYA
                 </p>
               </div>
             </div>
 
             <p class="text-sm leading-relaxed mb-4 text-[var(--text-secondary)]">
-              Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aperiam consequuntur cupiditate dignissimos distinctio, eum eveniet maxime neque nobis odio sapiente sequi, similique totam voluptas? Laborum quae qui quibusdam quidem? Aliquam corporis delectus fugiat minima quam quibusdam quo ratione rem, tempore?
+              <strong>Pimpinan Komisariat (PK) Ikatan Mahasiswa Muhammadiyah (IMM) Kaizen</strong> adalah salah satu basis perkaderan tingkat komisariat di lingkungan Fakultas Teknik Universitas Muhammadiyah Surabaya (UM Surabaya). Kami hadir sebagai wadah perjuangan mahasiswa dalam proses perkaderan, pengembangan intelektual, dakwah, serta pengabdian kepada masyarakat.
             </p>
             <p class="text-sm leading-relaxed text-[var(--text-secondary)]">
-              Nama <strong>Kaizen</strong> diambil dari filosofi Jepang yang berarti "perbaikan berkesinambungan" — mencerminkan komitmen organisasi untuk terus berkembang dan meningkatkan kualitas diri serta pelayanan kepada masyarakat.
+              Nama <strong>"Kaizen"</strong> diambil dari filosofi Jepang yang bermakna <em>"perbaikan atau perubahan berkesinambungan menuju arah yang lebih baik"</em>. Filosofi ini mencerminkan komitmen organisasi untuk terus berkembang, meningkatkan kualitas diri kader, serta memberikan pelayanan terbaik dan berdampak luas kepada masyarakat.
             </p>
           </div>
 
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
             <div class="p-6 rounded border border-[var(--border)] bg-[var(--surface)]">
-              <div class="w-8 h-1 rounded mb-3 bg-primary-brand"></div>
-              <h3 class="font-black text-base mb-2 font-display">Visi</h3>
-              <p class="text-sm leading-relaxed text-[var(--text-secondary)]">
-                [Visi organisasi akan diisi sesuai data resmi]
-              </p>
+              <div class="w-8 h-1 rounded mb-3 bg-[var(--info)]"></div>
+              <h3 class="font-display text-base text-[var(--text-primary)] mb-3">Profil & Gerakan</h3>
+              <ul class="text-sm leading-relaxed text-[var(--text-secondary)] space-y-2 list-disc list-inside">
+                <li>Berada di bawah naungan PC IMM Kota Surabaya & Koorkom UM Surabaya.</li>
+                <li>Berbasis utama di lingkup Fakultas Teknik UM Surabaya.</li>
+                <li>Mengusung identitas khas sebagai gerakan kader autentik.</li>
+                <li>Menggunakan *tagline* dakwah sosial <span class="font-semibold">#kaderautentik</span> dan <span class="font-semibold">#1bytelebihdekat</span>.</li>
+              </ul>
             </div>
             <div class="p-6 rounded border border-[var(--border)] bg-[var(--surface)]">
-              <div class="w-8 h-1 rounded mb-3 bg-[var(--warning)]"></div>
-              <h3 class="font-black text-base mb-2 font-display">Misi</h3>
-              <p class="text-sm leading-relaxed text-[var(--text-secondary)]">
-                [Misi organisasi akan diisi sesuai data resmi]
-              </p>
+              <div class="w-8 h-1 rounded mb-3 bg-[var(--accent)]"></div>
+              <h3 class="font-display text-base text-[var(--text-primary)] mb-3">Tradisi Perkaderan</h3>
+              <ul class="text-sm leading-relaxed text-[var(--text-secondary)] space-y-2">
+                <li><strong>Darul Arqam Dasar (DAD):</strong> Perkaderan formal dasar untuk internalisasi ideologi & moralitas.</li>
+                <li><strong>Bakti Sosial (Baksos):</strong> Pengabdian masyarakat aktif, seperti di Bangkalan, Madura.</li>
+                <li><strong>Srawung Kader:</strong> Forum diskusi dan silaturahmi gagasan merawat tradisi intelektual mahasiswa.</li>
+              </ul>
             </div>
           </div>
 
           <div>
-            <div class="section-label mb-3">Sejarah Singkat</div>
+            <div class="section-label mb-3">Sejarah & Rekam Jejak</div>
+            <p class="text-sm leading-relaxed mb-6 text-[var(--text-secondary)]">
+              Meskipun tahun SK pendirian pertama masih dalam penelusuran, keberadaan IMM Kaizen telah terdokumentasi aktif paling tidak sejak tahun <strong>2019</strong> dan secara konsisten terus mencetak kader persyarikatan hingga saat ini.
+            </p>
             <div class="space-y-4">
               <div
                   v-for="(item, i) in historyData"
                   :key="i"
                   class="flex gap-4 items-start"
               >
-                <div class="flex-shrink-0 w-12 h-6 flex items-center justify-center rounded text-xs font-black text-white bg-primary-brand font-display">
+                <div class="flex-shrink-0 w-12 h-6 flex items-center justify-center rounded text-xs font-bold text-white bg-[var(--brand)] font-display">
                   {{ item.year }}
                 </div>
-                <p class="text-sm pt-0.5 text-[var(--text-secondary)]">{{ item.event }}</p>
+                <p class="text-sm pt-0.5 text-[var(--text-secondary)] leading-relaxed">
+                  {{ item.event }}
+                </p>
               </div>
             </div>
           </div>
@@ -104,7 +113,7 @@ const infoData = [
 
         <div class="space-y-6">
           <div class="p-5 rounded border border-[var(--border)] bg-[var(--card)]">
-            <h4 class="font-black text-sm mb-4 font-display">Info Organisasi</h4>
+            <h4 class="font-display text-sm text-[var(--text-primary)] mb-4">Info Organisasi</h4>
             <dl class="space-y-3">
               <div
                   v-for="info in infoData"
@@ -117,14 +126,14 @@ const infoData = [
             </dl>
           </div>
 
-          <div class="p-5 rounded bg-primary-brand text-white">
-            <h4 class="font-black text-sm mb-2 font-display">Bergabung dengan Kami</h4>
-            <p class="text-xs mb-4 text-white/80">
-              Tertarik bergabung? Hubungi kami untuk informasi pendaftaran anggota baru.
+          <div class="p-5 rounded bg-[var(--brand)] text-white">
+            <h4 class="font-display text-sm mb-2 text-white">Bergabung dengan Kami</h4>
+            <p class="text-xs mb-4 text-white/80 leading-relaxed">
+              Tertarik menjadi bagian dari #kaderautentik Fakultas Teknik? Hubungi kami untuk informasi pendaftaran anggota baru.
             </p>
             <button
                 @click="navigateTo('/contact')"
-                class="w-full btn-primary !bg-white !text-primary-brand hover:!bg-[var(--surface)] justify-center font-bold"
+                class="w-full btn-primary !bg-white !text-[var(--brand)] hover:!bg-[var(--surface)] justify-center font-bold"
             >
               Hubungi Kami
             </button>
@@ -135,4 +144,3 @@ const infoData = [
     </div>
   </div>
 </template>
-
